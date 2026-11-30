@@ -128,7 +128,7 @@ export function SiteFooter() {
           }}
         >
           <iframe
-            src={`https://www.google.com/maps?q=${encodeURIComponent(business.address)}&output=embed`}
+            src={`https://www.google.com/maps?q=38.047505%2C-84.499904&output=embed`}
             loading="lazy"
             title="Business location map"
             style={{
